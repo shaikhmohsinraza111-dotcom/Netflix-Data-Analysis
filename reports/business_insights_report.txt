@@ -1,0 +1,62 @@
+NETFLIX DATA ANALYSIS
+BUSINESS INSIGHTS REPORT
+=======================================================
+
+1. DATASET OVERVIEW
+Total titles analysed: 8,790
+Total columns: 10
+
+2. CONTENT DISTRIBUTION
+Movie: 6,126 titles (69.69%)
+Tv Show: 2,664 titles (30.31%)
+
+Observation: Movies form the larger share of this dataset. TV Shows account for a smaller share of the available titles.
+
+3. TOP 5 COUNTRIES
+United States: 3,240 title-country entries
+India: 1,057 title-country entries
+United Kingdom: 638 title-country entries
+Pakistan: 421 title-country entries
+Canada: 271 title-country entries
+
+Observation: The United States has the highest number of country entries, followed by India and the United Kingdom. A title associated with multiple countries is counted for each.
+
+4. TOP 5 GENRES
+International Movies: 2,752 title-genre entries
+Dramas: 2,426 title-genre entries
+Comedies: 1,674 title-genre entries
+International TV Shows: 1,349 title-genre entries
+Documentaries: 869 title-genre entries
+
+Observation: International Movies and Dramas are the most frequently listed genres. Titles may belong to more than one genre.
+
+5. TOP 5 RELEASE YEARS
+2018: 1,146 titles
+2019: 1,030 titles
+2017: 1,030 titles
+2020: 953 titles
+2016: 901 titles
+
+Observation: 2018 has the highest title count in this dataset. This describes release years, not Netflix's annual acquisition or production volume.
+
+6. TOP 5 CONTENT RATINGS
+TV-MA: 3,205 titles
+TV-14: 2,157 titles
+TV-PG: 861 titles
+R: 799 titles
+PG-13: 490 titles
+
+Observation: TV-MA is the most common rating, followed by TV-14. The dataset contains a substantial amount of content carrying mature-audience classifications.
+
+7. BUSINESS RECOMMENDATIONS
+1. Review the strong representation of Movies when planning the balance of the content catalogue.
+2. Examine country-level representation to identify markets that may need further audience research.
+3. Use genre popularity as an input for content research, alongside viewing and engagement data.
+4. Compare release-year patterns with viewing data before making decisions about catalogue additions.
+5. Consider rating distribution when planning content for different audience segments.
+
+8. DATA LIMITATIONS
+- Country and genre counts can include multiple entries for one title.
+- Missing country information was excluded from country rankings.
+- This dataset alone does not provide viewing hours, revenue, audience engagement or profitability.
+- Findings describe this dataset and do not establish business causation.
